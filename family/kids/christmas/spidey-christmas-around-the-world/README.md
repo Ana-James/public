@@ -1,8 +1,32 @@
 # Spidey's Christmas Around the World
 
-A free, printable **24-day Advent calendar for families**. Each day has a letter from Spidey the spider, a short story from a different country, a small message and an easy family activity (most take 10–45 minutes, with flexible swaps for busy days). Written in Canadian English, for children roughly 6–12 with a parent or carer reading along.
+![Spidey ready for a Christmas adventure](img/day00.jpg)
 
-Day 1 starts on **1 December**. Dates are written as day/month only, so you can reuse the calendar every year.
+**A free, illustrated Advent calendar for curious children and their families.**
+
+Every December day, a little travelling spider sends a letter, shares a Christmas story from another country, and invites the family to enjoy something together. Read aloud, discover a tradition, make something, bake a treat or simply enjoy a quiet moment.
+
+[**Download the printable A4 calendar**](spideys-christmas-calendar.pdf) · [Customize the editable edition](spideys-christmas-calendar.md)
+
+## What is inside
+
+| Experience | What you get |
+|---|---|
+| Christmas around the world | 24 daily letters and stories inspired by literature, folklore and local traditions |
+| Family time | Crafts, games, small acts of kindness and flexible activities |
+| Christmas baking | Recipes for cinnamon buns, caramel popcorn, rice pudding, cookies and royal icing |
+| Conversations with Spidey | Friendly invitations to share personal stories and voice notes |
+| Make it your own | Editable Canadian English text, adaptable names and year |
+
+## A little look inside
+
+| A winter adventure | Christmas in Catalonia | Christmas by the sea |
+|---|---|---|
+| ![A snowy Canadian prairie](img/day01.jpg) | ![The Catalan Christmas log](img/day08.jpg) | ![A summer Christmas in Australia](img/day21.jpg) |
+
+## Start on December 1
+
+Print the calendar, give the children one letter each day, read the accompanying story together, and choose the activity that suits your time and energy. Keep the closing message until after the story. Dates are written as day and month so the resource can be reused.
 
 ## What is in this repository
 | file | what it is |
