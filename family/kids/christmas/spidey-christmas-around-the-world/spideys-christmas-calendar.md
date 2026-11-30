@@ -2916,3 +2916,17 @@ Print single-sided at actual size (A4). Each day begins with Spidey’s letter a
 :::
 ::::
 :::::::::
+
+:::: backpage
+# About this book
+
+**Spidey's Christmas Around the World**
+
+**Copyright © 2026 Ana James, The Clean Stack.** Licensed under Creative Commons Attribution 4.0 (CC BY 4.0): you may copy, share and adapt it, even commercially, if you give credit and say if you changed it. creativecommons.org/licenses/by/4.0
+
+**Made with:** Claude Code (Anthropic), ChatGPT (OpenAI) and Grok (xAI). **Reviewed and approved by:** Ana James, The Clean Stack.
+
+The text was written and edited with AI tools and reviewed by a person; the illustrations are AI-generated and chosen by a person. Eleven items are our retellings of public-domain tales and legends (see the page "where the stories come from"). Not affiliated with any publisher, brand or character owner.
+
+Full credits, rights and the editable source: the project page where you found this file.
+::::

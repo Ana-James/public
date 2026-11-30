@@ -13,14 +13,19 @@ Day 1 starts on **1 December**. Dates are written as day/month only, so you can 
 | `build.py`, `style.css` | rebuild the PDF with your own names and year |
 | `RIGHTS.md` | where every story comes from, its rights status and the licence of each part |
 | `EDITORIAL-CHECKLIST.md` | the checklist we used to check facts, tone and cultural claims |
-| `LICENSE` | licence of our own text and assets |
+| `LICENSE` | the standard CC BY 4.0 legal text |
+| `CREDITS.md` | copyright, who made it (Claude Code, ChatGPT, Grok) and who approved it |
 
 ## Adapt it to your own family and calendar
 The calendar is a **starting point**, not a fixed schedule. The best way to use it is to fit it to the real December of your family:
 1. **Look at your own calendar first** (paper, phone or shared family calendar). Mark the days that are already full: school events, lessons, sports, concerts, visits, trips, late work.
 2. **Swap days, don't skip them.** Each day is independent: move a heavy activity (baking, crafts) to a free evening and put a light one (the story only, a song, a question) on a busy day. The "For grown-ups" lines say which days are easy to shorten.
 3. **Make it yours.** Replace the template names and year (see below), add your own traditions, outings and family dates, remove what does not fit your faith, culture or budget, and change the treats to what you have.
-4. **If you use an AI assistant:** give it this Markdown file plus your calendar for December (only what you are happy to share) and ask: "Reorder and adapt this Advent calendar to my family's December: keep one story and one small activity per day, put the longest activities on my free days, and leave out anything that clashes." Check its result, and keep your family's private details out of anything you share publicly.
+4. **If you use an AI assistant that can see your calendar** (for example Claude, ChatGPT or Gemini with the Google Calendar or Outlook connector turned on), let it do the checking directly. Give it the Markdown file and this prompt:
+
+   > *Read the calendar I have connected, only the events from 1 to 24 December (title, date, time and who is invited; ignore everything else). Mark each day as FREE, BUSY or FULL (for example school events, lessons, sports, appointments, trips, late work). Then adapt the attached Advent calendar to my family: keep one story and one small activity per day, move the longest activities (baking, crafts, games night) to my free evenings, put the lightest ones (story only, a song, a question) on busy days, and drop or replace anything that clashes. Keep Day 24 on 24 December and keep every day that names a real festival date (for example Days 5, 6, 7, 8, 13 and 23) on that date. Show me the new order as a table with the reason for each change. **Do not add, change or delete any calendar event until I say yes.** When I approve, add one short all-day or evening event per day, titled with the story name, and nothing else.*
+
+   Why this works: the assistant sees your real December, so you do not have to type it in. Only share what you are comfortable with, and never publish the adapted version with your family's details in it. If your assistant cannot read your calendar, copy the December events into the chat instead.
 5. **Sharing your version?** Please remove names, addresses, schedules and photos of children first.
 
 ## Fill in the names and rebuild
