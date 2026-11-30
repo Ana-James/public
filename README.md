@@ -1,9 +1,28 @@
-# Public
+# Made to share
 
-Free things made by one family, for other families. Everything here is reviewed and has no private data.
+Free, practical resources made by one family, for other families. Things to print, make, learn from and adapt to your own life.
 
-Structure: `public / family / kids / christmas / <project>`. Each level is a subject folder; a new project is a new folder, not a new repository. A business area (`business/`) is added next to `family/` when its first item is ready.
+## Family
 
-| path | what |
+### Kids · Christmas
+
+[![Spidey's Christmas Around the World — a little spider's winter adventure](family/kids/christmas/spidey-christmas-around-the-world/img/day00.jpg)](family/kids/christmas/spidey-christmas-around-the-world/)
+
+**[Spidey's Christmas Around the World](family/kids/christmas/spidey-christmas-around-the-world/)**
+
+A little travelling spider sends your children a letter every December day, sharing Christmas traditions, magical stories and ideas for spending time together.
+
+| What you get | Start here |
 |---|---|
-| [`family/kids/christmas/spidey-christmas-around-the-world/`](family/kids/christmas/spidey-christmas-around-the-world/) | a free printable 24-day Christmas Advent calendar |
+| 24 days of illustrated letters, stories and family activities | [Download the printable A4 calendar](family/kids/christmas/spidey-christmas-around-the-world/spideys-christmas-calendar.pdf) |
+| Crafts, family games and Christmas baking | [Explore the project](family/kids/christmas/spidey-christmas-around-the-world/) |
+| An editable edition to personalize for your family | [Editable Markdown](family/kids/christmas/spidey-christmas-around-the-world/spideys-christmas-calendar.md) |
+| Sources, permissions and editorial checks | [Rights and sources](family/kids/christmas/spidey-christmas-around-the-world/RIGHTS.md) · [Editorial checklist](family/kids/christmas/spidey-christmas-around-the-world/EDITORIAL-CHECKLIST.md) |
+
+No subscription or special equipment required. Use the activities that fit your family, your time and your budget.
+
+---
+
+## About this collection
+
+Resources are organized by subject under `family/`. A separate `business/` section will be added when its first resource is ready. Each project includes its own instructions and rights information. We welcome constructive corrections through GitHub Issues.
