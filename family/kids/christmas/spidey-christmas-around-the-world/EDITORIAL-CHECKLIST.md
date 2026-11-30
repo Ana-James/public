@@ -8,5 +8,5 @@ Use this before sharing a new edition.
 6. **Dates:** day/month only in the shared text; years are template fields.
 7. **Activities:** safe for the stated age (no hot sugar for children, no knives); flexible swaps for busy days; budget friendly; no brand names needed.
 8. **Reading level and voice:** warm, Canadian English, parents included, short paragraphs, a question and a small challenge at the end of each letter.
-9. **Pictures:** no text with real initials or names; no real faces; AI assistance stated.
+9. **Pictures:** no real names and no real faces; any lettering in a picture is chosen on purpose and checked; AI assistance stated.
 10. **Final build:** rebuild the PDF, open every page, search the text for personal names and the metadata for author and software paths.

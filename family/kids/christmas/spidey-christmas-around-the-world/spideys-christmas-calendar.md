@@ -449,6 +449,8 @@ Spidey
 ::::
 
 
+![A Dutch Pakjesavond table: a little spider behind three wrapped presents with chocolate letters, a wooden shoe with a carrot, and a snowy canal beyond the window.](img/day05.jpg){.illus}
+
 ::::: story
 # The Chocolate Letter
 

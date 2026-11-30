@@ -33,7 +33,7 @@ Print the calendar, give the children one letter each day, read the accompanying
 |---|---|
 | `spideys-christmas-calendar.md` | the whole calendar as editable Markdown (pandoc "fenced divs") |
 | `spideys-christmas-calendar.pdf` | a ready-to-print PDF (A4), built from the Markdown |
-| `img/` | 24 illustrations (cover + 23 days; see `RIGHTS.md`; day 5 has no picture yet) |
+| `img/` | 25 illustrations (cover + 24 days; see `RIGHTS.md`) |
 | `build.py`, `style.css` | rebuild the PDF with your own names and year |
 | `RIGHTS.md` | where every story comes from, its rights status and the licence of each part |
 | `EDITORIAL-CHECKLIST.md` | the checklist we used to check facts, tone and cultural claims |

@@ -27,7 +27,7 @@ Days 5, 6, 8, 12, 13, 14, 15, 17, 18, 19, 20, 21 and 23 are new stories inspired
 Lato (SIL Open Font License), Noto Serif (SIL Open Font License), DejaVu Sans Mono (free licence). They are not included in this repository; the PDF embeds subsets as the licences allow.
 
 ## Illustrations
-Generated with an AI image tool and chosen and edited by people. In the United States and several other countries, images made without enough human authorship may not be protected by copyright, so we offer them under CC BY 4.0 on a best-effort basis. They show no real people. The picture for day 5 is missing (the original showed personal initials); a generic one will be added.
+Generated with an AI image tool and chosen and edited by people. In the United States and several other countries, images made without enough human authorship may not be protected by copyright, so we offer them under CC BY 4.0 on a best-effort basis. They show no real people.
 
 ## Not included on purpose
 Personal names, places of residence, pets, schedules and any private notes were removed before publishing. Template fields (`{{CHILDREN}}`, `{{YEAR}}`, `{{NEXT_YEAR}}`) take their place.
