@@ -1,0 +1,18 @@
+body{font-family:'Lato','Noto Sans',sans-serif;font-size:11.5pt;line-height:1.5;color:#222;max-width:none}
+.day,.back>.backpage,.backpage{page-break-before:always}
+header#title-block-header{display:none}
+.covertitle{font-family:'Noto Serif',serif;font-size:34pt;color:#8c1d2b;text-align:center;margin-top:30mm}
+.coversub,.opennote{text-align:center;color:#7a5c3a}
+h1,h2,h3{font-family:'Noto Serif',serif;color:#8c1d2b;page-break-after:avoid}
+.illus,img{max-width:100%;border-radius:6px;display:block;margin:6mm auto}
+figcaption{font-size:9pt;font-style:italic;text-align:center;color:#666}
+.letter{margin-bottom:6mm}.signoff{font-style:italic}
+.story{font-family:'Noto Serif',serif;font-size:11pt}
+.credit{font-size:9pt;color:#666}
+.message{background:#fbf3e6;border-left:4px solid #c9973f;padding:3mm 5mm;margin:6mm 0}
+.activity{border:1px solid #d9c7a7;padding:3mm 5mm;margin:6mm 0}
+.grownups{font-size:10pt;color:#444;border-top:1px dashed #bbb;margin-top:4mm}
+.poem{font-family:'Noto Serif',serif;white-space:pre-line}
+table{border-collapse:collapse;font-size:9.5pt}td,th{border-bottom:1px solid #ddd;padding:2mm 3mm;vertical-align:top;text-align:left}
+.cover{page-break-after:always}
+.day:not(.cover)::before{content:"DAY " attr(data-day) " · " attr(data-date) " · " attr(data-country);display:block;font-size:9.5pt;letter-spacing:.06em;color:#8c1d2b;border-bottom:1px solid #e3d3b5;padding-bottom:2mm;margin-bottom:5mm}
